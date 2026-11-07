@@ -20,6 +20,14 @@ npm run dev
 
 Open [http://localhost:3000](http://localhost:3000).
 
+If the Ledg API server is already using port 3000, start the landing on 3001:
+
+```bash
+npm run dev -- -p 3001
+```
+
+Then open [http://localhost:3001](http://localhost:3001).
+
 ## Checks
 
 ```bash
