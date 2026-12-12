@@ -40,6 +40,7 @@
   --font-sans: var(--font-inter);
   --font-mono: var(--font-inter);
   --font-heading: var(--font-bricolage);
+  --font-serif: var(--font-instrument-serif);
 
   --radius-sm: calc(var(--radius) * 0.6);
   --radius-md: calc(var(--radius) * 0.8);
@@ -56,19 +57,20 @@
 :root {
   color-scheme: light;
 
-  --canvas: #ffffff;
+  --canvas: #f6f3ec;
   --surface: #ffffff;
-  --ink: #111413;
-  --ink-soft: #5f6562;
-  --ink-mute: #8b918e;
-  --line: #e7e7e2;
+  --ink: #12150f;
+  --ink-soft: #5b615a;
+  --ink-mute: #8a8f86;
+  --line: #e3ded2;
   --brand: #10b981;
-  --brand-strong: #0b8a60;
+  --brand-strong: #0b7a57;
   --brand-deep: #0b3d2c;
-  --brand-soft: #e8f5ee;
-  --stage: #f4f4f1;
-  --stage-soft: #fafaf8;
-  --night: #0e1210;
+  --brand-soft: #e6f4ec;
+  --stage: #efebe1;
+  --stage-soft: #fbf9f4;
+  --night: #0a0f0c;
+  --grid-line: rgba(18, 21, 15, 0.055);
 
   /* Chart accents */
   --chart-green: #10b981;
@@ -88,7 +90,7 @@
   --warning: #d97706;
   --border: var(--line);
   --ring: var(--brand);
-  --radius: 1rem;
+  --radius: 1.15rem;
 }
 
 .dark {
@@ -107,6 +109,7 @@
   --stage: #151c18;
   --stage-soft: #111713;
   --night: #070b09;
+  --grid-line: rgba(255, 255, 255, 0.05);
 
   --foreground: var(--ink);
   --popover: var(--surface);
