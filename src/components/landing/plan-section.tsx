@@ -51,7 +51,10 @@ export function PlanSection() {
       <div className="container-page">
         <div className="max-w-2xl">
           <SectionLabel number="03">Plan</SectionLabel>
-          <SectionHeading>Give every rupee a job.</SectionHeading>
+          <SectionHeading>
+            Give every rupee{" "}
+            <em className="accent-serif text-brand-strong">a job.</em>
+          </SectionHeading>
           <p className="text-ink-soft mt-5 max-w-[52ch] text-base leading-relaxed sm:text-lg">
             Set a monthly budget for each space, track what you lend and borrow,
             and share a ledger with the people who spend alongside you. No
@@ -65,7 +68,7 @@ export function PlanSection() {
           </Button>
         </div>
 
-        <div className="bg-stage mt-12 rounded-[2rem] p-5 sm:rounded-[2.5rem] sm:p-8 lg:p-10">
+        <div className="stage-panel mt-12 rounded-[2rem] p-5 sm:rounded-[2.5rem] sm:p-8 lg:p-10">
           <div className="grid gap-10 lg:grid-cols-12 lg:items-center">
             <div className="order-2 min-w-0 space-y-4 lg:order-1 lg:col-span-5">
               <Card className="p-5">

@@ -471,6 +471,42 @@
       transparent 70%
     );
   }
+
+  /* Section tray the mockups sit on: warm paper, hairline edge, and a
+     whisper of emerald so every panel reads as one system. */
+  .stage-panel {
+    border: 1px solid var(--line);
+    background:
+      radial-gradient(
+        110% 80% at 8% 0%,
+        rgba(16, 185, 129, 0.06),
+        transparent 58%
+      ),
+      radial-gradient(
+        90% 70% at 100% 100%,
+        rgba(11, 61, 44, 0.05),
+        transparent 62%
+      ),
+      var(--stage-soft);
+  }
+
+  .dark .stage-panel {
+    background:
+      radial-gradient(
+        110% 80% at 8% 0%,
+        rgba(52, 211, 153, 0.08),
+        transparent 58%
+      ),
+      var(--stage-soft);
+  }
+
+  /* Editorial accent inside headings. */
+  .accent-serif {
+    font-family: var(--font-serif);
+    font-style: italic;
+    font-weight: 400;
+    letter-spacing: -0.01em;
+  }
 }
 
 @keyframes rise {

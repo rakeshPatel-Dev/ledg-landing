@@ -95,7 +95,10 @@ export function PrivacySection() {
       <div className="container-page">
         <div className="max-w-2xl">
           <SectionLabel number="05">More</SectionLabel>
-          <SectionHeading>The small things, handled.</SectionHeading>
+          <SectionHeading>
+            The small things,{" "}
+            <em className="accent-serif text-brand-strong">handled.</em>
+          </SectionHeading>
           <p className="text-ink-soft mt-5 max-w-[52ch] text-base leading-relaxed sm:text-lg">
             Ledg is a web app for the phone in your hand. Take your data with
             you, choose how the app looks and moves, and keep shared-space
@@ -103,7 +106,7 @@ export function PrivacySection() {
           </p>
         </div>
 
-        <div className="bg-stage mt-12 rounded-[2rem] p-5 sm:rounded-[2.5rem] sm:p-8 lg:p-10">
+        <div className="stage-panel mt-12 rounded-[2rem] p-5 sm:rounded-[2.5rem] sm:p-8 lg:p-10">
           <div className="grid gap-10 lg:grid-cols-12 lg:items-center">
             <div className="flex justify-center lg:col-span-5">
               <PhoneFrame

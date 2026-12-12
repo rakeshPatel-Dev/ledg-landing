@@ -63,7 +63,8 @@ export function IntelligenceSection() {
               Insights
             </SectionLabel>
             <SectionHeading className="text-white">
-              The month, explained.
+              The month,{" "}
+              <em className="accent-serif text-emerald-300">explained.</em>
             </SectionHeading>
             <p className="mt-5 max-w-[52ch] text-base leading-relaxed text-white/60 sm:text-lg">
               Savings rate, category breakdown, quick observations, and

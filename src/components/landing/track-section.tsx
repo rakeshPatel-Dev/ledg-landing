@@ -76,7 +76,10 @@ export function TrackSection() {
       <div className="container-page">
         <div className="max-w-2xl">
           <SectionLabel number="01">Track</SectionLabel>
-          <SectionHeading>Out of your head. Into Ledg.</SectionHeading>
+          <SectionHeading>
+            Out of your head.{" "}
+            <em className="accent-serif text-brand-strong">Into Ledg.</em>
+          </SectionHeading>
           <p className="text-ink-soft mt-5 max-w-[52ch] text-base leading-relaxed sm:text-lg">
             A coffee, a cab, a client payment. Start with the amount, pick a
             category, and Ledg handles the rest. No forms to fight, no receipts
@@ -90,7 +93,7 @@ export function TrackSection() {
           </Button>
         </div>
 
-        <div className="bg-stage mt-12 rounded-[2rem] p-5 sm:rounded-[2.5rem] sm:p-8 lg:p-10">
+        <div className="stage-panel mt-12 rounded-[2rem] p-5 sm:rounded-[2.5rem] sm:p-8 lg:p-10">
           <div className="grid gap-10 lg:grid-cols-12 lg:items-start">
             <div className="flex justify-center lg:col-span-5">
               <PhoneFrame

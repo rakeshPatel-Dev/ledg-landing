@@ -59,7 +59,10 @@ export function UnderstandSection() {
         <div className="max-w-2xl">
           <SectionLabel number="02">Understand</SectionLabel>
           <SectionHeading>
-            See the month, not just the transactions.
+            See the month,{" "}
+            <em className="accent-serif text-brand-strong">
+              not just the transactions.
+            </em>
           </SectionHeading>
           <p className="text-ink-soft mt-5 max-w-[52ch] text-base leading-relaxed sm:text-lg">
             Income and expenses sit side by side, with net saved, category
@@ -74,7 +77,7 @@ export function UnderstandSection() {
           </Button>
         </div>
 
-        <div className="bg-stage mt-12 rounded-[2rem] p-5 sm:rounded-[2.5rem] sm:p-8 lg:p-10">
+        <div className="stage-panel mt-12 rounded-[2rem] p-5 sm:rounded-[2.5rem] sm:p-8 lg:p-10">
           <div className="grid gap-10 lg:grid-cols-12 lg:items-center">
             <div className="order-2 min-w-0 space-y-4 lg:order-1 lg:col-span-7">
               <div className="bg-brand-strong shadow-brand-strong/20 rounded-[2rem] p-5 text-white shadow-lg sm:p-6 dark:bg-emerald-600">
